@@ -25,6 +25,8 @@ People involved in Avida-ED over the years:
 - Arya ??? (Initial Developer on Avida-ED v.3, native development phase)
 - Diane J. Blackwood (Developer, Avida-ED v.3 and Avida-ED v.4, web app development phase)
 - Matt Rupp (Developer, Emscripten transpilation of 'avida' to 'avida.js')
+- Raheem 'Heem' ??? (WAVES intern, advanced drag-and-drop JS library)
+- ??? (WAVES intern, ???)
 
 (Please email elsberry at msu dot edu for additions or corrections to the above list.)
  
