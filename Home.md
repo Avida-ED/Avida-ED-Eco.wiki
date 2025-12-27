@@ -21,7 +21,7 @@ People involved in Avida-ED over the years:
 - Louise 'Weezy' Mead (Education Assessment for Avida-ED)
 - Jeff Clune (Initial development, Avida-ED v.1)
 - Kaben Nanlohy (Developer, Avida-ED v.1 and v.2)
-- Wesley R. Elsberry (Avida-ED multi-grid beta, consultant on Avida-ED v.3 and v.4)
+- Wesley R. Elsberry (Developer, Avida-ED v.1 multi-grid beta, consultant on Avida-ED v.3 and v.4)
 - Arya ??? (Initial Developer on Avida-ED v.3, native development phase)
 - Diane J. Blackwood (Developer, Avida-ED v.3 and Avida-ED v.4, web app development phase)
 - Matt Rupp (Developer, Emscripten transpilation of 'avida' to 'avida.js')
