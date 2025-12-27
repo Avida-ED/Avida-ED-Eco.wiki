@@ -26,7 +26,7 @@ People involved in Avida-ED over the years:
 - Diane J. Blackwood (Developer, Avida-ED v.3 and Avida-ED v.4, web app development phase)
 - Matt Rupp (Developer, Emscripten transpilation of 'avida' to 'avida.js')
 - Raheem 'Heem' ??? (WAVES intern, advanced drag-and-drop JS library)
-- ??? (WAVES intern, ???)
+- Jimin Song (WAVES intern, Dojo v.1.x removal)
 
 (Please email elsberry at msu dot edu for additions or corrections to the above list.)
  
